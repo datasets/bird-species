@@ -21,7 +21,6 @@ One in four of the world's living bird species nests in South America and nowher
 - **The years are for species recognised today.** A bird split off from another keeps the year of its own first name, so the list can grow without a new discovery.
 - **What counts as a species is a judgement.** Other lists, such as AviList, differ a little.
 - **Regions are broad, and are about breeding.** Winter visitors do not count. South America includes Trinidad, the Galápagos and the Falklands. North America includes the Caribbean; Mexico is in Middle America; Africa includes Madagascar and North Africa; Europe and northern Asia takes in the Middle East, northern China and Japan; Australasia includes New Zealand and the islands of eastern Indonesia. A species that breeds in several regions counts in each, so the rows can't be added up. Ten species found worldwide are in no region's count.
-- **"Living" means not marked extinct.** The list itself describes a few of these as extinct in the wild or probably extinct. The list's website says 164 species are extinct; its spreadsheet, which we use, marks 163.
 - **Ranges leave out most places where people introduced a bird.**
 
 ## Source and licence
