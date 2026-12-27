@@ -29,6 +29,7 @@
     "mode": "frozen",
     "snapshot": "2026-12-27"
   },
+  "status": "stable",
   "resources": [
     {
       "name": "species",
@@ -354,7 +355,7 @@
         "height": 300,
         "transform": [
           {
-            "calculate": "toNumber(datum.decade)",
+            "calculate": "isDate(datum.decade) ? utcyear(datum.decade) : toNumber(datum.decade)",
             "as": "dn"
           },
           {
@@ -437,6 +438,10 @@
               {
                 "calculate": "'Before 1850: half'",
                 "as": "lab"
+              },
+              {
+                "calculate": "960",
+                "as": "ly"
               }
             ],
             "mark": {
@@ -452,7 +457,8 @@
                 "type": "quantitative"
               },
               "y": {
-                "datum": 930
+                "field": "ly",
+                "type": "quantitative"
               },
               "text": {
                 "field": "lab",

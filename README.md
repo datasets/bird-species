@@ -19,13 +19,13 @@ One in four of the world's living bird species nests in South America and nowher
 
 - **Described is not the same as discovered.** The year is when a species got its first scientific name. The list starts in 1758 because the rules of animal naming do.
 - **The years are for species recognised today.** A bird split off from another keeps the year of its own first name, so the list can grow without a new discovery.
-- **What counts as a species is a judgement.** Other lists, such as [AviList](https://www.avilist.org/), differ a little.
+- **What counts as a species is a judgement.** Other lists, such as AviList, differ a little.
 - **Regions are broad, and are about breeding.** Winter visitors do not count. North America includes the Caribbean; Mexico is in Middle America; Africa includes Madagascar; Australasia includes New Zealand and the islands of eastern Indonesia. A species that breeds in several regions counts in each, so the rows can't be added up. Ten species found worldwide are in no region's count.
 - **Ranges leave out most places where people introduced a bird.**
 
 ## Source and licence
 
-[IOC World Bird List](https://www.worldbirdnames.org/new/), version 15.2, by Frank Gill, David Donsker and Pamela Rasmussen (editors), 2026, [doi:10.14344/IOC.ML.15.2](https://doi.org/10.14344/IOC.ML.15.2). [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/): use it freely, with credit. We put it in one row per species, spelled out the region codes and counted by family, region and decade; the list's comments and its 19,797 subspecies are in the original.
+[IOC World Bird List](https://www.worldbirdnames.org/new/), version 15.2, by Frank Gill, David Donsker and Pamela Rasmussen (editors), 2026. [Creative Commons Attribution 3.0](https://creativecommons.org/licenses/by/3.0/): use it freely, with credit. We put it in one row per species, spelled out the region codes and counted by family, region and decade; the list's comments and its 19,797 subspecies are in the original.
 
 See also [the world's mammal species](https://datahub.io/core/mammal-species).
 
