@@ -29,7 +29,7 @@
     "mode": "frozen",
     "snapshot": "2026-12-27"
   },
-  "status": "stable",
+  "status": "enriched",
   "resources": [
     {
       "name": "species",
