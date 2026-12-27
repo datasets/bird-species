@@ -1,0 +1,467 @@
+{
+  "name": "bird-species",
+  "title": "List of the World's Bird Species",
+  "description": "One in four of the world's 11,000 living bird species nests only in South America. Every bird species, with its order, family, English name, the year it was described, where it breeds and whether it is extinct.",
+  "keywords": [
+    "list of bird species",
+    "all birds of the world",
+    "how many bird species",
+    "bird families",
+    "bird names",
+    "extinct birds",
+    "IOC World Bird List",
+    "ornithology"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-3.0",
+      "title": "Creative Commons Attribution 3.0",
+      "path": "https://creativecommons.org/licenses/by/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IOC World Bird List, version 15.2 (Gill, Donsker and Rasmussen, editors)",
+      "path": "https://www.worldbirdnames.org/new/ioc-lists/master-list-2/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-27"
+  },
+  "resources": [
+    {
+      "name": "species",
+      "path": "data/species.csv",
+      "title": "Every bird species",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "scientific_name"
+        ],
+        "fields": [
+          {
+            "name": "scientific_name",
+            "type": "string",
+            "description": "Genus and species."
+          },
+          {
+            "name": "english_name",
+            "type": "string",
+            "description": "The list's English name."
+          },
+          {
+            "name": "order",
+            "type": "string",
+            "description": "Order."
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family."
+          },
+          {
+            "name": "family_english",
+            "type": "string",
+            "description": "Everyday name of the family."
+          },
+          {
+            "name": "year_described",
+            "type": "year",
+            "description": "Year the species was first given a scientific name."
+          },
+          {
+            "name": "described_by",
+            "type": "string",
+            "description": "Who described it, and when. Brackets mean it was first placed in another genus."
+          },
+          {
+            "name": "breeding_regions",
+            "type": "string",
+            "description": "Broad regions where it breeds, or bred, separated by |."
+          },
+          {
+            "name": "breeding_range",
+            "type": "string",
+            "description": "Where in those regions, as the list words it. n, e, s, w and c stand for north, east, south, west and central; I. and Is. for island and islands."
+          },
+          {
+            "name": "nonbreeding_range",
+            "type": "string",
+            "description": "Where it goes outside the breeding season, if much different."
+          },
+          {
+            "name": "subspecies",
+            "type": "integer",
+            "description": "Number of subspecies the list recognises, extinct ones included. 0 means none."
+          },
+          {
+            "name": "extinct",
+            "type": "boolean",
+            "description": "True if it has died out since about 1500."
+          },
+          {
+            "name": "extinct_known_from",
+            "type": "string",
+            "description": "For extinct species: specimen (described from a bird that was alive when obtained) or subfossil (described from remains)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "families",
+      "path": "data/families.csv",
+      "title": "Species in each family",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "family"
+        ],
+        "fields": [
+          {
+            "name": "order",
+            "type": "string",
+            "description": "Order."
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "Family."
+          },
+          {
+            "name": "family_english",
+            "type": "string",
+            "description": "Everyday name of the family."
+          },
+          {
+            "name": "species",
+            "type": "integer",
+            "description": "Number of species, extinct ones included."
+          },
+          {
+            "name": "extinct_species",
+            "type": "integer",
+            "description": "Number of those that are extinct."
+          },
+          {
+            "name": "described_since_2000",
+            "type": "integer",
+            "description": "Number first described in 2000 or later."
+          }
+        ]
+      }
+    },
+    {
+      "name": "regions",
+      "path": "data/regions.csv",
+      "title": "Species breeding in each part of the world",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region"
+        ],
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Broad region."
+          },
+          {
+            "name": "living_species",
+            "type": "integer",
+            "description": "Living species that breed there."
+          },
+          {
+            "name": "only_here",
+            "type": "integer",
+            "description": "Living species that breed there and in no other region."
+          },
+          {
+            "name": "extinct_species",
+            "type": "integer",
+            "description": "Extinct species that bred there."
+          }
+        ]
+      }
+    },
+    {
+      "name": "described-by-decade",
+      "path": "data/described-by-decade.csv",
+      "title": "Species described in each decade",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "decade"
+        ],
+        "fields": [
+          {
+            "name": "decade",
+            "type": "year",
+            "description": "First year of the decade."
+          },
+          {
+            "name": "species_described",
+            "type": "integer",
+            "description": "Species on today's list that were first described in the decade."
+          },
+          {
+            "name": "running_total",
+            "type": "integer",
+            "description": "Species described by the end of the decade."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "regions",
+      "title": "One in four living bird species nests only in South America",
+      "description": "Living bird species that breed in one region of the world and no other. South America has 2,663 of them, out of 11,064 living species; Africa comes second with 1,930. Regions with fewer than 200, mostly oceans, are left out. North America here includes the Caribbean but not Mexico, which is in Middle America.",
+      "resources": [
+        "regions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 300,
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "region",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 190,
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    3100
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.region == 'South America'",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "region",
+                  "type": "nominal",
+                  "title": "Region"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Species that nest only here",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "region",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 190,
+                  "labelColor": "#111827"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    3100
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",d"
+              }
+            }
+          }
+        ],
+        "transform": [
+          {
+            "calculate": "toNumber(datum.only_here)",
+            "as": "v"
+          },
+          {
+            "filter": "datum.v >= 200"
+          }
+        ]
+      }
+    },
+    {
+      "name": "decades",
+      "title": "Half of the bird species we know today had been named by 1850",
+      "description": "Species on today's list by the decade in which they were first described. The 1830s and 1840s each added more than 1,100. The 2010s added 54. The last bar covers 2020 to early 2026 only.",
+      "resources": [
+        "described-by-decade"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 300,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.decade)",
+            "as": "dn"
+          },
+          {
+            "calculate": "toNumber(datum.species_described)",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.dn + 10",
+            "as": "d2"
+          },
+          {
+            "calculate": "datum.dn + 's'",
+            "as": "name"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "stroke": "white",
+              "strokeWidth": 1
+            },
+            "encoding": {
+              "x": {
+                "field": "dn",
+                "type": "quantitative",
+                "axis": {
+                  "title": "",
+                  "format": "d",
+                  "tickCount": 6,
+                  "grid": false
+                },
+                "scale": {
+                  "domain": [
+                    1750,
+                    2030
+                  ],
+                  "nice": false
+                }
+              },
+              "x2": {
+                "field": "d2"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Species described per decade",
+                  "tickCount": 5,
+                  "format": ",d"
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.dn < 1850",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "name",
+                  "type": "nominal",
+                  "title": "Decade"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Species described",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.dn == 1760"
+              },
+              {
+                "calculate": "'Before 1850: half'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "dn",
+                "type": "quantitative"
+              },
+              "y": {
+                "datum": 930
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

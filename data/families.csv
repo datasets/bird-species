@@ -1,0 +1,252 @@
+order,family,family_english,species,extinct_species,described_since_2000
+Struthioniformes,Struthionidae,Ostriches,2,0,0
+Rheiformes,Rheidae,Rheas,2,0,0
+Apterygiformes,Apterygidae,Kiwis,5,0,1
+Casuariiformes,Casuariidae,"Cassowaries, Emu",4,0,0
+Tinamiformes,Tinamidae,Tinamous,46,0,0
+Anseriformes,Anhimidae,Screamers,3,0,0
+Anseriformes,Anseranatidae,Magpie Goose,1,0,0
+Anseriformes,Anatidae,"Ducks, Geese, Swans",174,8,0
+Galliformes,Megapodiidae,Megapodes,21,0,0
+Galliformes,Cracidae,"Chachalacas, Curassows, Guans",57,0,0
+Galliformes,Numididae,Guineafowl,8,0,0
+Galliformes,Odontophoridae,New World Quail,34,0,0
+Galliformes,Phasianidae,Pheasants & Allies,187,2,1
+Caprimulgiformes,Caprimulgidae,Nightjars,98,1,2
+Steatornithiformes,Steatornithidae,Oilbird,1,0,0
+Nyctibiiformes,Nyctibiidae,Potoos,7,0,0
+Podargiformes,Podargidae,Frogmouths,16,0,0
+Aegotheliformes,Aegothelidae,Owlet-nightjars,10,0,0
+Apodiformes,Hemiprocnidae,Treeswifts,4,0,0
+Apodiformes,Apodidae,Swifts,108,0,0
+Apodiformes,Trochilidae,Hummingbirds,366,1,3
+Musophagiformes,Musophagidae,Turacos,23,0,0
+Otidiformes,Otididae,Bustards,26,0,0
+Cuculiformes,Cuculidae,Cuckoos,157,2,0
+Mesitornithiformes,Mesitornithidae,Mesites,3,0,0
+Pterocliformes,Pteroclidae,Sandgrouse,16,0,0
+Columbiformes,Columbidae,"Pigeons, Doves",352,13,1
+Gruiformes,Heliornithidae,Finfoots,3,0,0
+Gruiformes,Sarothruridae,Flufftails & Forest Rails,15,0,1
+Gruiformes,Rallidae,"Rails, Crakes & Coots",153,22,1
+Gruiformes,Psophiidae,Trumpeters,3,0,0
+Gruiformes,Gruidae,Cranes,15,0,0
+Gruiformes,Aramidae,Limpkin,1,0,0
+Podicipediformes,Podicipedidae,Grebes,22,3,0
+Phoenicopteriformes,Phoenicopteridae,Flamingos,6,0,0
+Charadriiformes,Turnicidae,Buttonquail,18,1,0
+Charadriiformes,Burhinidae,"Stone-curlews, Thick-knees",10,0,0
+Charadriiformes,Pluvianellidae,Magellanic Plover,1,0,0
+Charadriiformes,Chionidae,Sheathbills,2,0,0
+Charadriiformes,Haematopodidae,Oystercatchers,12,1,0
+Charadriiformes,Ibidorhynchidae,Ibisbill,1,0,0
+Charadriiformes,Recurvirostridae,"Stilts, Avocets",10,0,0
+Charadriiformes,Charadriidae,Plovers,69,1,0
+Charadriiformes,Pluvianidae,Egyptian Plover,1,0,0
+Charadriiformes,Rostratulidae,Painted-snipes,3,0,0
+Charadriiformes,Jacanidae,Jacanas,8,0,0
+Charadriiformes,Pedionomidae,Plains-wanderer,1,0,0
+Charadriiformes,Thinocoridae,Seedsnipes,4,0,0
+Charadriiformes,Scolopacidae,"Sandpipers, Snipes",98,5,1
+Charadriiformes,Dromadidae,Crab-plover,1,0,0
+Charadriiformes,Glareolidae,"Coursers, Pratincoles",17,0,0
+Charadriiformes,Laridae,"Gulls, Terns, Skimmers",106,0,0
+Charadriiformes,Stercorariidae,Skuas,7,0,0
+Charadriiformes,Alcidae,Auks,25,1,0
+Eurypygiformes,Rhynochetidae,Kagu,1,0,0
+Eurypygiformes,Eurypygidae,Sunbittern,1,0,0
+Phaethontiformes,Phaethontidae,Tropicbirds,3,0,0
+Gaviiformes,Gaviidae,Loons,5,0,0
+Sphenisciformes,Spheniscidae,Penguins,19,0,0
+Procellariiformes,Oceanitidae,Austral Storm Petrels,10,0,1
+Procellariiformes,Diomedeidae,Albatrosses,21,0,0
+Procellariiformes,Hydrobatidae,Northern Storm Petrels,18,1,1
+Procellariiformes,Procellariidae,"Petrels, Shearwaters, Diving Petrels",100,3,2
+Ciconiiformes,Ciconiidae,Storks,20,0,0
+Suliformes,Fregatidae,Frigatebirds,5,0,0
+Suliformes,Sulidae,"Gannets, Boobies",11,0,0
+Suliformes,Anhingidae,"Anhingas, Darters",4,0,0
+Suliformes,Phalacrocoracidae,"Cormorants, Shags",34,1,0
+Pelecaniformes,Threskiornithidae,"Ibises, Spoonbills",36,1,0
+Pelecaniformes,Ardeidae,"Herons, Bitterns",74,6,2
+Pelecaniformes,Scopidae,Hamerkop,1,0,0
+Pelecaniformes,Balaenicipitidae,Shoebill,1,0,0
+Pelecaniformes,Pelecanidae,Pelicans,8,0,0
+Opisthocomiformes,Opisthocomidae,Hoatzin,1,0,0
+Accipitriformes,Cathartidae,New World Vultures,7,0,0
+Accipitriformes,Sagittariidae,Secretarybird,1,0,0
+Accipitriformes,Pandionidae,Osprey,1,0,0
+Accipitriformes,Accipitridae,"Kites, Hawks, Eagles",254,1,2
+Strigiformes,Tytonidae,Barn Owls,20,0,0
+Strigiformes,Strigidae,Owls,236,5,11
+Coliiformes,Coliidae,Mousebirds,6,0,0
+Leptosomiformes,Leptosomidae,Cuckoo-roller,1,0,0
+Trogoniformes,Trogonidae,Trogons,47,0,0
+Bucerotiformes,Upupidae,Hoopoes,3,1,0
+Bucerotiformes,Phoeniculidae,Wood Hoopoes,8,0,0
+Bucerotiformes,Bucerotidae,Hornbills,64,0,2
+Coraciiformes,Coraciidae,Rollers,13,0,0
+Coraciiformes,Brachypteraciidae,Ground Rollers,5,0,0
+Coraciiformes,Alcedinidae,Kingfishers,117,1,0
+Coraciiformes,Todidae,Todies,5,0,0
+Coraciiformes,Momotidae,Motmots,14,0,0
+Coraciiformes,Meropidae,Bee-eaters,31,0,0
+Piciformes,Galbulidae,Jacamars,18,0,0
+Piciformes,Bucconidae,Puffbirds,37,0,1
+Piciformes,Capitonidae,New World Barbets,15,0,2
+Piciformes,Semnornithidae,Toucan Barbets,2,0,0
+Piciformes,Ramphastidae,Toucans,38,0,0
+Piciformes,Megalaimidae,Asian Barbets,35,0,0
+Piciformes,Lybiidae,African Barbets,44,0,0
+Piciformes,Indicatoridae,Honeyguides,16,0,0
+Piciformes,Picidae,Woodpeckers,239,1,1
+Cariamiformes,Cariamidae,Seriemas,2,0,0
+Falconiformes,Falconidae,"Caracaras, Falcons",65,2,1
+Psittaciformes,Strigopidae,New Zealand Parrots,4,1,0
+Psittaciformes,Cacatuidae,Cockatoos,22,0,1
+Psittaciformes,Psittacidae,African & New World Parrots,181,4,1
+Psittaciformes,Psittaculidae,Old World Parrots,202,12,2
+Passeriformes,Acanthisittidae,New Zealand Wrens,4,2,0
+Passeriformes,Sapayoidae,Sapayoa,1,0,0
+Passeriformes,Philepittidae,Asities,4,0,0
+Passeriformes,Eurylaimidae,Typical Broadbills,10,0,0
+Passeriformes,Calyptomenidae,African & Green Broadbills,6,0,0
+Passeriformes,Pittidae,Pittas,46,0,0
+Passeriformes,Furnariidae,Ovenbirds,321,2,4
+Passeriformes,Thamnophilidae,Antbirds,240,0,8
+Passeriformes,Formicariidae,Antthrushes,12,0,0
+Passeriformes,Grallariidae,Antpittas,70,0,8
+Passeriformes,Conopophagidae,Gnateaters,12,0,0
+Passeriformes,Rhinocryptidae,Tapaculos,65,0,13
+Passeriformes,Melanopareiidae,Crescentchests,4,0,0
+Passeriformes,Tyrannidae,"Tyrant Flycatchers, Calyptura",444,0,8
+Passeriformes,Cotingidae,Cotingas,66,0,1
+Passeriformes,Pipridae,Manakins,55,0,1
+Passeriformes,Tityridae,"Tityras, Becards & Allies",36,0,0
+Passeriformes,Oxyruncidae,Sharpbill,1,0,0
+Passeriformes,Onychorhynchidae,Royal Flycatchers & Allies,7,0,0
+Passeriformes,Menuridae,Lyrebirds,2,0,0
+Passeriformes,Atrichornithidae,Scrubbirds,2,0,0
+Passeriformes,Ptilonorhynchidae,Bowerbirds,24,0,0
+Passeriformes,Climacteridae,Australasian Treecreepers,7,0,0
+Passeriformes,Maluridae,Australasian Wrens,33,0,0
+Passeriformes,Meliphagidae,Honeyeaters,195,1,4
+Passeriformes,Dasyornithidae,Bristlebirds,3,0,0
+Passeriformes,Pardalotidae,Pardalotes,4,0,0
+Passeriformes,Acanthizidae,Australasian Warblers,66,1,0
+Passeriformes,Pomatostomidae,Australasian Babblers,5,0,0
+Passeriformes,Orthonychidae,Logrunners,3,0,0
+Passeriformes,Cnemophilidae,Satinbirds,3,0,0
+Passeriformes,Melanocharitidae,"Berrypeckers, Longbills",12,0,1
+Passeriformes,Paramythiidae,Painted Berrypeckers,3,0,0
+Passeriformes,Callaeidae,New Zealand Wattlebirds,5,2,0
+Passeriformes,Notiomystidae,Stitchbird,1,0,0
+Passeriformes,Psophodidae,Whipbirds,5,0,0
+Passeriformes,Cinclosomatidae,"Jewel-babblers, Quail-thrushes",12,0,0
+Passeriformes,Platysteiridae,"Wattle-eyes, Batises",32,0,1
+Passeriformes,Malaconotidae,Bushshrikes,50,0,1
+Passeriformes,Machaerirhynchidae,Boatbills,2,0,0
+Passeriformes,Vangidae,Vangas & Allies,40,0,0
+Passeriformes,Pityriasidae,Bristlehead,1,0,0
+Passeriformes,Artamidae,"Woodswallows, Butcherbirds & Allies",24,0,0
+Passeriformes,Rhagologidae,Mottled Berryhunter,1,0,0
+Passeriformes,Aegithinidae,Ioras,4,0,0
+Passeriformes,Campephagidae,Cuckooshrikes,108,0,0
+Passeriformes,Mohouidae,Whiteheads,3,0,0
+Passeriformes,Neosittidae,Sittellas,3,0,0
+Passeriformes,Eulacestomatidae,Ploughbill,1,0,0
+Passeriformes,Oreoicidae,Australo-Papuan Bellbirds,3,0,0
+Passeriformes,Falcunculidae,Shriketits,3,0,0
+Passeriformes,Pachycephalidae,Whistlers & Allies,63,0,0
+Passeriformes,Vireonidae,"Vireos, Greenlets, Shrike-babblers",65,0,0
+Passeriformes,Oriolidae,"Figbirds, Old World Orioles, Piopios",41,2,0
+Passeriformes,Dicruridae,Drongos,28,0,0
+Passeriformes,Rhipiduridae,Fantails,65,0,1
+Passeriformes,Monarchidae,Monarchs,105,4,0
+Passeriformes,Platylophidae,Jayshrike,1,0,0
+Passeriformes,Laniidae,Shrikes,34,0,0
+Passeriformes,Corvidae,"Crows, Jays",138,0,0
+Passeriformes,Corcoracidae,Australian Mudnesters,2,0,0
+Passeriformes,Melampittidae,Melampittas,2,0,0
+Passeriformes,Ifritidae,Ifrit,1,0,0
+Passeriformes,Paradisaeidae,Birds-of-paradise,45,0,0
+Passeriformes,Petroicidae,Australasian Robins,51,0,0
+Passeriformes,Picathartidae,Rockfowl,2,0,0
+Passeriformes,Chaetopidae,Rockjumpers,2,0,0
+Passeriformes,Eupetidae,Rail-babbler,1,0,0
+Passeriformes,Bombycillidae,Waxwings,3,0,0
+Passeriformes,Ptiliogonatidae,Silky-flycatchers,4,0,0
+Passeriformes,Hypocoliidae,Hypocolius,1,0,0
+Passeriformes,Dulidae,Palmchat,1,0,0
+Passeriformes,Mohoidae,Oos,5,5,0
+Passeriformes,Hylocitreidae,Hylocitrea,1,0,0
+Passeriformes,Stenostiridae,Fairy Flycatchers,9,0,0
+Passeriformes,Paridae,"Tits, Chickadees",62,0,0
+Passeriformes,Remizidae,Penduline Tits,11,0,0
+Passeriformes,Nicatoridae,Nicators,3,0,0
+Passeriformes,Panuridae,Bearded Reedling,1,0,0
+Passeriformes,Alaudidae,Larks,98,0,0
+Passeriformes,Pycnonotidae,Bulbuls,162,0,2
+Passeriformes,Hirundinidae,"Swallows, Martins",92,0,0
+Passeriformes,Pnoepygidae,Cupwings,4,0,0
+Passeriformes,Macrosphenidae,"Crombecs, African Warblers",18,0,0
+Passeriformes,Cettiidae,Cettia Bush Warblers & Allies,31,0,1
+Passeriformes,Scotocercidae,Streaked Scrub Warbler,1,0,0
+Passeriformes,Erythrocercidae,Yellow Flycatchers,3,0,0
+Passeriformes,Hyliidae,Hylias,2,0,0
+Passeriformes,Aegithalidae,Bushtits,12,0,0
+Passeriformes,Phylloscopidae,Leaf Warblers,81,0,3
+Passeriformes,Acrocephalidae,Reed Warblers & Allies,61,7,0
+Passeriformes,Locustellidae,Grassbirds & Allies,67,1,4
+Passeriformes,Donacobiidae,Black-capped Donacobius,1,0,0
+Passeriformes,Bernieridae,Tetrakas & Allies,11,0,0
+Passeriformes,Cisticolidae,Cisticolas & Allies,166,0,3
+Passeriformes,Sylviidae,Sylviid Babblers,32,0,1
+Passeriformes,Paradoxornithidae,Parrotbills & Allies,38,0,0
+Passeriformes,Zosteropidae,White-eyes,151,3,4
+Passeriformes,Timaliidae,"Babblers, Scimitar Babblers",58,0,1
+Passeriformes,Pellorneidae,Ground Babblers,67,0,1
+Passeriformes,Leiothrichidae,Laughingthrushes & Allies,143,0,2
+Passeriformes,Modulatricidae,Dapple-throat & Allies,3,0,0
+Passeriformes,Promeropidae,Sugarbirds,2,0,0
+Passeriformes,Irenidae,Fairy-bluebirds,3,0,0
+Passeriformes,Regulidae,"Goldcrests, Kinglets",6,0,0
+Passeriformes,Elachuridae,Elachura,1,0,0
+Passeriformes,Hyliotidae,Hyliotas,4,0,0
+Passeriformes,Troglodytidae,Wrens,96,0,2
+Passeriformes,Polioptilidae,Gnatcatchers,22,0,2
+Passeriformes,Sittidae,Nuthatches,29,0,0
+Passeriformes,Tichodromidae,Wallcreeper,1,0,0
+Passeriformes,Certhiidae,Treecreepers,9,0,0
+Passeriformes,Salpornithidae,Spotted Creepers,2,0,0
+Passeriformes,Mimidae,"Mockingbirds, Thrashers",35,0,0
+Passeriformes,Sturnidae,"Starlings, Rhabdornises",125,5,0
+Passeriformes,Buphagidae,Oxpeckers,2,0,0
+Passeriformes,Turdidae,Thrushes,195,5,2
+Passeriformes,Muscicapidae,"Chats, Old World Flycatchers",355,0,4
+Passeriformes,Cinclidae,Dippers,5,0,0
+Passeriformes,Chloropseidae,Leafbirds,12,0,0
+Passeriformes,Dicaeidae,Flowerpeckers,56,0,1
+Passeriformes,Nectariniidae,Sunbirds,152,0,0
+Passeriformes,Passeridae,"Old World Sparrows, Snowfinches",43,0,0
+Passeriformes,Ploceidae,"Weavers, Widowbirds",122,0,0
+Passeriformes,Estrildidae,"Waxbills, Munias & Allies",140,0,0
+Passeriformes,Viduidae,"Indigobirds, Whydahs",20,0,0
+Passeriformes,Peucedramidae,Olive Warbler,1,0,0
+Passeriformes,Prunellidae,Accentors,12,0,0
+Passeriformes,Motacillidae,"Wagtails, Pipits",70,0,1
+Passeriformes,Urocynchramidae,Przevalski's Finch,1,0,0
+Passeriformes,Fringillidae,"Finches, Euphonias",238,19,1
+Passeriformes,Calcariidae,"Longspurs, Snow Buntings",6,0,0
+Passeriformes,Rhodinocichlidae,Thrush-tanager,1,0,0
+Passeriformes,Emberizidae,Buntings,44,0,0
+Passeriformes,Passerellidae,New World Sparrows,141,1,3
+Passeriformes,Calyptophilidae,Chat-tanagers,2,0,0
+Passeriformes,Phaenicophilidae,Greater Antillean Tanagers,9,0,0
+Passeriformes,Zeledoniidae,Wrenthrush,1,0,0
+Passeriformes,Teretistridae,Cuban Warblers,2,0,0
+Passeriformes,Icteridae,"Oropendolas, New World Orioles, Blackbirds",108,1,0
+Passeriformes,Parulidae,New World Warblers,120,0,1
+Passeriformes,Mitrospingidae,Mitrospingid Tanagers,4,0,0
+Passeriformes,Cardinalidae,Cardinals & Allies,54,0,1
+Passeriformes,Thraupidae,Tanagers & Allies,394,1,4
