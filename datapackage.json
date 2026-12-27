@@ -222,7 +222,7 @@
     {
       "name": "regions",
       "title": "One in four living bird species nests only in South America",
-      "description": "Living bird species that breed in one region of the world and no other. South America has 2,663 of them, out of 11,064 living species; Africa comes second with 1,930. Regions with fewer than 200, mostly oceans, are left out. North America here includes the Caribbean but not Mexico, which is in Middle America.",
+      "description": "Living bird species that breed in one region of the world and no other. South America has 2,663 of them, out of 11,064 living species; Africa comes second with 1,930. Regions with fewer than 200, mostly oceans, are left out. S and SE Asia is South and Southeast Asia. North America here includes the Caribbean but not Mexico, which is in Middle America.",
       "resources": [
         "regions"
       ],
@@ -250,6 +250,7 @@
                   "domain": false,
                   "labelFontSize": 13,
                   "labelLimit": 190,
+                  "labelExpr": "datum.label == 'South and Southeast Asia' ? 'S and SE Asia' : datum.label == 'Europe and northern Asia' ? 'Europe, N Asia' : datum.label == 'North America and the Caribbean' ? 'North America' : datum.label",
                   "labelColor": "#111827"
                 }
               },
@@ -260,7 +261,7 @@
                 "scale": {
                   "domain": [
                     0,
-                    3100
+                    3700
                   ]
                 }
               },
@@ -309,6 +310,7 @@
                   "domain": false,
                   "labelFontSize": 13,
                   "labelLimit": 190,
+                  "labelExpr": "datum.label == 'South and Southeast Asia' ? 'S and SE Asia' : datum.label == 'Europe and northern Asia' ? 'Europe, N Asia' : datum.label == 'North America and the Caribbean' ? 'North America' : datum.label",
                   "labelColor": "#111827"
                 }
               },
@@ -319,7 +321,7 @@
                 "scale": {
                   "domain": [
                     0,
-                    3100
+                    3700
                   ]
                 }
               },
@@ -406,6 +408,12 @@
                   "title": "Species described per decade",
                   "tickCount": 5,
                   "format": ",d"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    1400
+                  ]
                 }
               },
               "color": {
@@ -433,14 +441,14 @@
           {
             "transform": [
               {
-                "filter": "datum.dn == 1760"
+                "filter": "datum.dn == 1750"
               },
               {
                 "calculate": "'Before 1850: half'",
                 "as": "lab"
               },
               {
-                "calculate": "960",
+                "calculate": "1290",
                 "as": "ly"
               }
             ],
